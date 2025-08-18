@@ -41,6 +41,7 @@ body {
 }
 
 .cards {
+  /* background-image: url('./images/bg-main-mobile.png');  */
   position: relative;
   display: flex;
   flex-direction: column;
@@ -177,7 +178,7 @@ form {
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
   padding: 100px 20px 20px;
   width: 100%;
-  max-width: 400px;
+  max-width: 500px;
   margin-top: -130px;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -237,11 +238,13 @@ form .form-group:nth-child(2) {
 /* Media Queries */
 @media (min-width: 1024px) {
     .containerr {
-        background-image: url('./images/bg-main-desktop.png');
+        /* background-image: url('./images/bg-main-desktop.png'); */
         flex-direction: row;
+        justify-content: center;
+     
     }
     .cards {
-        margin-left: 0;
+        /* margin-left: 0; */
     }
     .card-front,
     .card-back {
@@ -249,8 +252,9 @@ form .form-group:nth-child(2) {
         height: 250px;
     }
     form {
-        padding: 150px 20px 20px;
-        width: 400px;
-        margin-top: -180px;
+      padding: 50px;
+      width: 100%;
+      max-width: 500px;
+      margin-top: -30px;
     }
 }
